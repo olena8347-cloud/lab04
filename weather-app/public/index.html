@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Weather Service</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-r from-blue-400 to-blue-700 min-h-screen flex items-center justify-center">
+
+<div class="bg-white shadow-2xl rounded-2xl p-8 w-full max-w-md">
+<h1 class="text-3xl font-bold text-center text-blue-600 mb-6">🌤️ Сервіс перевірки погоди</h1>
+<label class="block mb-2 font-semibold">Введіть місто</label>
+<input id="city" type="text" placeholder="Наприклад: Kyiv" class="border rounded-lg p-3 w-full mb-4 focus:outline-none focus:ring-2 focus:ring-blue-400"/>
+<button onclick="getWeather()" class="bg-blue-500 hover:bg-blue-600 transition text-white p-3 w-full rounded-lg font-semibold">Отримати погоду</button>
+<div id="loading" class="text-center mt-4 hidden">⏳ Завантаження...</div>
+<div id="result" class="mt-6 text-center text-lg"></div>
+<div id="error" class="mt-4 text-red-500 text-center"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
